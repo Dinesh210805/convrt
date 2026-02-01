@@ -1,0 +1,26 @@
+# Core dependencies
+textual>=0.47.0
+rich>=13.7.0
+click>=8.1.7
+
+# PDF operations
+pdf2docx>=0.5.8
+pypdf>=4.0.0
+img2pdf>=0.5.1
+
+# Word operations
+python-docx>=1.1.0
+docx2pdf>=0.1.8
+
+# Image operations
+Pillow>=10.2.0
+
+# Excel/CSV operations
+openpyxl>=3.1.2
+pandas>=2.2.0
+
+# Markdown operations
+markdown>=3.5.0
+
+# PDF generation
+reportlab>=4.0.0

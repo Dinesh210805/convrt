@@ -1,0 +1,80 @@
+[tool.poetry]
+name = "convrt"
+version = "1.0.0"
+description = "Interactive TUI Document Converter - Convert files between formats with a beautiful terminal interface"
+authors = ["convrt"]
+readme = "README.md"
+license = "MIT"
+keywords = ["document", "converter", "pdf", "word", "image", "tui", "terminal"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Utilities",
+    "Topic :: Office/Business",
+]
+
+[tool.poetry.dependencies]
+python = "^3.10"
+textual = "^0.47.0"
+rich = "^13.7.0"
+click = "^8.1.7"
+
+# PDF operations
+pdf2docx = "^0.5.8"
+pypdf = "^4.0.0"
+img2pdf = "^0.5.1"
+
+# Word operations
+python-docx = "^1.1.0"
+docx2pdf = "^0.1.8"
+
+# Image operations
+Pillow = "^10.2.0"
+
+# Excel/CSV operations
+openpyxl = "^3.1.2"
+pandas = "^2.2.0"
+
+# Markdown operations
+markdown = "^3.5.0"
+
+# PDF generation
+reportlab = "^4.0.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.0.0"
+pytest-asyncio = "^0.23.0"
+pytest-cov = "^4.1.0"
+black = "^24.1.0"
+ruff = "^0.1.0"
+mypy = "^1.8.0"
+
+[tool.poetry.scripts]
+convrt = "convrt.__main__:main"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.black]
+line-length = 100
+target-version = ['py310']
+
+[tool.ruff]
+line-length = 100
+select = ["E", "F", "W", "I", "N", "UP", "B", "C4"]
+ignore = ["E501"]
+
+[tool.mypy]
+python_version = "3.10"
+warn_return_any = true
+warn_unused_configs = true
+ignore_missing_imports = true
